@@ -133,12 +133,6 @@ p:last-child{margin-bottom:0}
 
 /* ---------- Header ---------- */
 
-/* Notice bar above the header (Dec 2026: Bec's Meta accounts disabled).
-   To take it down, delete the .site-note block from each page. */
-.site-note{background:var(--blue-deep);color:#fff;text-align:center;padding:12px var(--pad)}
-.site-note p{max-width:880px;margin:0 auto;font-size:.86rem;line-height:1.6;font-weight:400}
-.site-note a{color:#fff;text-decoration:underline;text-underline-offset:3px;white-space:nowrap}
-
 .site-head{
   position:sticky;top:0;z-index:60;
   background:rgba(255,255,255,.96);
